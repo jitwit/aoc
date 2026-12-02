@@ -1,6 +1,6 @@
 .PHONY : help fetch clean haskell very-clean leaderboard.json
 
-y = 2025
+y = 2026
 d = 1
 
 help :
